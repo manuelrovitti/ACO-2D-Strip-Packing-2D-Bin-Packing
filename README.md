@@ -1,1 +1,3 @@
 # ACO-2D-Strip-Packing-2D-Bin-Packing
+This report presents the steps required to apply the Ant Colony Optimization (ACO) algorithm to solve two combinatorial optimization problems: the Two-Dimensional Bin Packing Problem (2BP) and the Strip Packing Problem (2SP), introducing the additional constraint that items must be packed in levels.
+The proposed approach is based on the algorithmic structure presented in the paper "An Ant Colony Optimization Heuristic for Solving the Two-Dimensional Level Packing Problem". The main mechanisms of the proposed algorithm will be adopted, excluding the implementation of the Local Search phase.
